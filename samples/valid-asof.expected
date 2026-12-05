@@ -1,0 +1,6 @@
+fy-offset info: fy minus end year: 0:3, 1:3
+vintage info: 3 periods, 3 repeated in later filings, 1 first value differs from latest
+lag info: days from end to first 10-K or 10-Q: n=3 min=35 median=51 max=51
+asof info: as of 2024-03-01: 3 periods ended, 3 visible, 0 not yet filed, 1 visible values differ from latest
+lookahead-differs warn: us-gaap:Revenues/USD 2023-01-01..2023-12-31: as-of 400 (filed 2024-02-20) vs latest 410 (filed 2025-02-18)
+summary: 6 entries, 0 bad, 3 periods, 0 errors, 1 warnings

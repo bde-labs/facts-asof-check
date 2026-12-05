@@ -1,0 +1,40 @@
+{
+  "cik": 9999992,
+  "entityName": "Example Co",
+  "facts": {
+    "dei": {
+      "EntityCommonStockSharesOutstanding": {
+        "label": "Shares outstanding",
+        "description": "Made-up cover-page rows.",
+        "units": {
+          "shares": [
+            {"end": "2024-04-30", "val": 5000, "accn": "0000999999-24-000010", "fy": 2024, "fp": "Q1", "form": "10-Q", "filed": "2024-05-06"},
+            {"end": "2024-06-28", "val": 5100, "accn": "0000999999-24-000020", "fy": null, "fp": null, "form": "8-K", "filed": "2024-06-25"}
+          ]
+        }
+      }
+    },
+    "us-gaap": {
+      "Revenues": {
+        "label": "Revenues",
+        "description": "Made-up revenue rows.",
+        "units": {
+          "USD": [
+            {"start": "2023-01-01", "end": "2023-12-31", "val": 400, "accn": "0000999999-24-000003", "fy": 2023, "fp": "FY", "form": "10-K", "filed": "2024-02-20", "frame": "CY2023"},
+            {"start": "2023-01-01", "end": "2023-12-31", "val": 410, "accn": "0000999999-25-000003", "fy": 2024, "fp": "FY", "form": "10-K", "filed": "2025-02-18"}
+          ]
+        }
+      },
+      "Assets": {
+        "label": "Assets",
+        "description": "Made-up balance rows.",
+        "units": {
+          "USD": [
+            {"end": "2023-12-31", "val": 1000, "accn": "999999-24-3", "fy": 2023, "fp": "FY", "form": "10-K", "filed": "2024-02-20"},
+            {"end": "2023-12-31", "val": "1000", "accn": "0000999999-25-000003", "fy": 2024, "fp": "FY", "form": "10-K", "filed": "2025-02-18", "frame": "CY2023Q4I"}
+          ]
+        }
+      }
+    }
+  }
+}

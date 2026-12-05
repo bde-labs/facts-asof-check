@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "facts-asof-check"
+version = "0.1.0"
+description = "Check one saved SEC company-facts JSON file for shape, vintage, and as-of visibility."
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+keywords = ["sec", "xbrl", "company-facts", "json", "as-of", "vintage", "lint", "cli"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Software Development :: Quality Assurance",
+]
+dependencies = []
+
+[project.scripts]
+facts-asof-check = "facts_asof_check.cli:main_cli"
+
+[project.urls]
+Homepage = "https://github.com/bde-labs/facts-asof-check"
+Repository = "https://github.com/bde-labs/facts-asof-check"
+Issues = "https://github.com/bde-labs/facts-asof-check/issues"
+
+[tool.setuptools.packages.find]
+include = ["facts_asof_check*"]
