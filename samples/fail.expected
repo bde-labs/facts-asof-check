@@ -1,0 +1,9 @@
+bad-accn error: us-gaap:Assets/USD[1]: accn "999999-24-3" is not NNNNNNNNNN-YY-NNNNNN
+bad-shape error: us-gaap:Assets/USD[2]: val is not a JSON number
+null-context info: 1 entries have no fy; forms: 8-K
+fy-offset info: fy minus end year: 0:2, 1:1
+filed-before-end warn: dei:EntityCommonStockSharesOutstanding/shares[2]: filed 2024-06-25 is before end 2024-06-28
+frame-not-latest error: us-gaap:Revenues/USD 2023-01-01..2023-12-31: frame CY2023 is on 0000999999-24-000003 filed 2024-02-20; latest is 0000999999-25-000003 filed 2025-02-18
+vintage info: 3 periods, 1 repeated in later filings, 1 first value differs from latest
+lag info: days from end to first 10-K or 10-Q: n=2 min=6 median=28.5 max=51
+summary: 6 entries, 2 bad, 3 periods, 3 errors, 1 warnings

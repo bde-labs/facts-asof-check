@@ -1,0 +1,27 @@
+#!/usr/bin/env bash
+# Runs the tests and the CLI on the committed samples. Offline, standard library only, writes no files.
+set -euo pipefail
+cd "$(dirname "$0")"
+export PYTHONDONTWRITEBYTECODE=1
+
+python3 -B -m unittest discover -s tests -t . -q
+
+expect() {
+  local want_rc="$1" expected="$2"; shift 2
+  local got rc=0
+  got="$("$@")" || rc=$?
+  if [ "$rc" != "$want_rc" ]; then
+    echo "check: exit $rc, wanted $want_rc: $*" >&2; exit 1
+  fi
+  if [ "$got" != "$(cat "$expected")" ]; then
+    echo "check: output differs from $expected" >&2; exit 1
+  fi
+}
+
+expect 0 samples/valid.expected python3 -B -m facts_asof_check samples/valid.json
+expect 0 samples/valid-asof.expected python3 -B -m facts_asof_check samples/valid.json --as-of 2024-03-01
+expect 1 samples/fail.expected python3 -B -m facts_asof_check samples/fail.json
+for bad in not-json no-facts duplicate-key; do
+  expect 2 /dev/null python3 -B -m facts_asof_check "samples/bad/$bad.json" 2>/dev/null
+done
+echo "check: ok"
